@@ -35,3 +35,7 @@ streamlit run app.py
 6. Hacer clic en Deploy.
 
 Streamlit genera una URL pública que puede compartirse en LinkedIn.
+
+## Live Demo
+
+👉 https://TU-APP.streamlit.app
